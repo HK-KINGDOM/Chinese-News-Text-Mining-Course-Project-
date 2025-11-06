@@ -33,6 +33,7 @@
 │   └── cleaned/                      # 清洗后数据
 ├── requirements.txt                   # 项目依赖
 └── README.md                         # 项目说明
+```
 ## 环境要求
 Python 版本
 Python 3.8 或更高版本
