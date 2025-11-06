@@ -76,7 +76,7 @@ pip install jupyter notebook
 ### 最后生成可视化结果
 04_可视化/Word_frequency_analysis_visualization.ipynb    # 词频可视化
 04_可视化/articles_avg_pmi_visual_analysis.ipynb         # 文档互信息可视化
-**快速开始**
+# 快速开始
 git clone https://github.com/your-username/Chinese-News-Text-Mining.git
 cd Chinese-News-Text-Mining
 
